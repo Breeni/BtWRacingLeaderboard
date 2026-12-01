@@ -1,4 +1,4 @@
-## Interface: 120007, 120100, 120105
+## Interface: 120007, 120100, 120105, 120107
 ## Title: Racing Leaderboard
 ## Version: @project-version@
 ## Notes: 
